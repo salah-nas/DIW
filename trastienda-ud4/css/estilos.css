@@ -165,27 +165,12 @@
     }
 
     ul {
-      display: flex;
-      align-items: center;
-      justify-content: space-around;
       list-style: none;
       padding: 0;
       margin: 0;
     }
 
-    li {
-      flex: 1;
-      min-width: 0;
-      text-align: center;
-    }
-
     a {
-      display: block;
-      padding: 0.85rem 0.25rem;
-      font-size: var(--text-sm);
-      white-space: nowrap;
-    }
-
       color: var(--text-muted);
       text-decoration: none;
 
@@ -407,7 +392,7 @@
   .card :is(h2, h3, p) {
     margin-block: 0.5rem;
   }
-
+}
 
 /* 4. Capa reservada para utilidades.
    Las reglas de esta capa prevalecen sobre components y base. */
