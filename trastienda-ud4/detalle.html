@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La paciente silenciosa · La Trastienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" aria-label="Volver al inicio">←</a>
+    <h1>La paciente silenciosa</h1>
+  </header>
+  <main class="book-detail">
+    <div class="book-cover-wrap">
+      <img class="card-cover" src="img/pacienteSilenciosa.jpg" alt="Portada de La paciente silenciosa">
+      <span class="badge badge--featured">Más vendido</span>
+    </div>
+    <p class="book-author">Alex Michaelides</p>
+    <p class="book-price">19,90 €</p>
+    <button class="btn-primary" type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+    <section class="book-synopsis">
+      <h2>Sinopsis</h2>
+    </section>
+    <ul class="book-specs">
+      <li>ISBN</li>
+      <li>Páginas</li>
+      <li>Editorial</li>
+      <li>Encuadernación</li>
+    </ul>
+  </main>
+  <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+    <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+    <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+    <a href="carrito.html">Ir a la cesta</a>
+    <form method="dialog">
+      <button type="submit">Seguir comprando</button>
+    </form>
+  </dialog>
+</body>
+</html>

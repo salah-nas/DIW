@@ -13,8 +13,17 @@
 <body>
   <header>
     <a href="index.html">La Trastienda</a>
-    <button type="button" aria-label="Buscar">🔍</button>
-    <button type="button" aria-label="Abrir menú">☰</button>
+    <button type="button" aria-label="Buscar">
+      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.35-4.35"></path>
+      </svg>
+    </button>
+    <button type="button" aria-label="Abrir menú" popovertarget="menu-drawer">
+      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
   </header>
 
   <main>
@@ -48,11 +57,12 @@
   <h2>Recomendados</h2>
 
   <article class="card">
+    <img class="card-cover" src="img/elSilencioDeLaCiudadBlanca.jpg" alt="Portada de El silencio de la ciudad blanca">
     <h3><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
     <p>Eva García Sáenz de Urturi</p>
     <p>20,90 €</p>
     <span class="badge">Más vendido</span>
-    <button type="button">Añadir a la cesta</button>
+    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
   </article>
 
   <article class="card">
@@ -60,14 +70,14 @@
     <p>Stieg Larsson</p>
     <p>12,95 €</p>
     <span class="badge"></span>
-    <button type="button">Añadir a la cesta</button>
+    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
   </article>
 
   <article class="card">
     <h3><a href="detalle.html">Perdida</a></h3>
     <p>Gillian Flynn</p>
     <p>16,90 €</p>
-    <button type="button">Añadir a la cesta</button>
+    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
   </article>
 </section>
   </main>
@@ -80,5 +90,24 @@
       <li><a href="perfil.html">Perfil</a></li>
     </ul>
   </nav>
+  <aside id="menu-drawer" popover class="drawer" aria-label="Menú lateral">
+    <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">✕</button>
+    <p>La Trastienda</p>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="explorar.html">Explorar</a></li>
+      <li><a href="carrito.html">Cesta</a></li>
+      <li><a href="perfil.html">Perfil</a></li>
+    </ul>
+  </aside>
+
+  <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+    <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+    <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+    <a href="carrito.html">Ir a la cesta</a>
+    <form method="dialog">
+      <button type="submit">Seguir comprando</button>
+    </form>
+  </dialog>
 </body>
 </html>
