@@ -190,10 +190,6 @@
     }
   }
 
-  h2 + .card {
-    border-top: 2px solid var(--brand);
-  }
-
   article.card {
     position: relative;
     isolation: isolate;
@@ -234,9 +230,18 @@
 
   }
 
+  h2 + .card {
+    border-top: 2px solid var(--brand);
+  }
+
+
+  .card-author {
+    font-size: var(--text-sm);
+  }
 
   .card button, .btn-primary {
     display: inline-block;
+    min-height: 44px;
     background-color: var(--color-accent-oklch);
     color: white;
     border: 0;
@@ -271,7 +276,8 @@
     &:empty { display: none; }
   }
 
-  .card .badge {
+  .card .badge,
+  .book-cover-wrap .badge {
     position: absolute;
     inset-block-start: 0.75rem;
     inset-inline-start: 0.75rem;
