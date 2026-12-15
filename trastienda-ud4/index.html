@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es"> <!-- Marcas de la defensa oral: [Xn-a] localiza · [Xn-b] explica/calcula · [Xn-c] en vivo/predice (X = bolsa A, B o C; n = nº de pregunta) -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>La Trastienda · Inicio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- [A11-a] -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- [A11-a] -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"> <!-- [A11-a] -->
 
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <header>
-    <a href="index.html">La Trastienda</a>
-    <button type="button" aria-label="Buscar">
-      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <a href="index.html">La Trastienda</a> <!-- [A12-b] -->
+    <button type="button" aria-label="Buscar"> <!-- [A12-a] -->
+      <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <!-- [B10-a · A12-b] -->
         <circle cx="11" cy="11" r="8"></circle>
         <path d="m21 21-4.35-4.35"></path>
       </svg>
     </button>
-    <button type="button" aria-label="Abrir menú" popovertarget="menu-drawer">
+    <button type="button" aria-label="Abrir menú" popovertarget="menu-drawer"> <!-- [A12-a · C6-a] -->
       <svg class="icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 6h16M4 12h16M4 18h16"></path>
       </svg>
@@ -54,44 +54,44 @@
     </section>
 
     <section>
-  <h2>Recomendados</h2>
+  <h2>Recomendados</h2> <!-- [A4-a] -->
 
-  <article class="card">
-    <img class="card-cover" src="img/elSilencioDeLaCiudadBlanca.jpg" alt="Portada de El silencio de la ciudad blanca">
+  <article class="card"> <!-- [A4-a · A3-a] -->
+    <img class="card-cover" src="img/elSilencioDeLaCiudadBlanca.jpg" alt="Portada de El silencio de la ciudad blanca"> <!-- [B6-a] -->
     <h3><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
-    <p class="card-author">Eva García Sáenz de Urturi</p>
+    <p class="card-author">Eva García Sáenz de Urturi</p> <!-- [A6-b · A9-a] -->
     <p>20,90 €</p>
-    <span class="badge">Más vendido</span>
-    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+    <span class="badge">Más vendido</span> <!-- [A3-c · C1-a] -->
+    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button> <!-- [C7-a · B4-b] -->
   </article>
 
   <article class="card">
     <h3><a href="detalle.html">Millennium 1: Los hombres que no amaban a las mujeres</a></h3>
     <p class="card-author">Stieg Larsson</p>
     <p>12,95 €</p>
-    <span class="badge"></span>
-    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+    <span class="badge"></span> <!-- [A2-a] -->
+    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button> <!-- [C7-a] -->
   </article>
 
   <article class="card">
     <h3><a href="detalle.html">Perdida</a></h3>
     <p class="card-author">Gillian Flynn</p>
     <p>16,90 €</p>
-    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button>
+    <button type="button" commandfor="modal-cesta" command="show-modal">Añadir a la cesta</button> <!-- [C7-a] -->
   </article>
 </section>
   </main>
 
-  <nav aria-label="Secciones de la app">
+  <nav aria-label="Secciones de la app"> <!-- [C4-a] -->
     <ul>
-      <li><a href="index.html" aria-current="page">Inicio</a></li>
-      <li><a href="explorar.html">Explorar</a></li>
+      <li><a href="index.html" aria-current="page">Inicio</a></li> <!-- [A1-a] -->
+      <li><a href="explorar.html">Explorar</a></li> <!-- [A5-a] -->
       <li><a href="carrito.html">Cesta</a></li>
-      <li><a href="perfil.html">Perfil</a></li>
+      <li><a href="perfil.html">Perfil</a></li> <!-- [A1-c] -->
     </ul>
   </nav>
-  <aside id="menu-drawer" popover class="drawer" aria-label="Menú lateral">
-    <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">✕</button>
+  <aside id="menu-drawer" popover class="drawer" aria-label="Menú lateral"> <!-- [C6-a] -->
+    <button type="button" popovertarget="menu-drawer" popovertargetaction="hide" aria-label="Cerrar menú">✕</button> <!-- [C6-b] -->
     <p>La Trastienda</p>
     <ul>
       <li><a href="index.html">Inicio</a></li>
@@ -101,11 +101,11 @@
     </ul>
   </aside>
 
-  <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+  <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta"> <!-- [C7-a] -->
     <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
     <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
     <a href="carrito.html">Ir a la cesta</a>
-    <form method="dialog">
+    <form method="dialog"> <!-- [C7-b] -->
       <button type="submit">Seguir comprando</button>
     </form>
   </dialog>

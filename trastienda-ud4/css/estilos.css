@@ -1,7 +1,7 @@
 /* UD4 · Cascada, especificidad, herencia, variables, color moderno y nesting
    Orden de prioridad: utilities > components > base.
-*/
-*, *::before, *::after {
+*/ /* Marcas de la defensa oral: [Xn-a] localiza · [Xn-b] explica/calcula · [Xn-c] en vivo/predice (X = bolsa A, B o C; n = nº de pregunta) */
+*, *::before, *::after { /* [B1-a] */
   box-sizing: border-box;
 }
 
@@ -40,7 +40,7 @@
   --text-main: var(--color-neutral-900);
   --text-muted: var(--color-neutral-500);
   --border-subtle: var(--color-neutral-200);
-  --brand: var(--color-primary-500);
+  --brand: var(--color-primary-500); /* [A7-a] */
   --brand-hover: var(--color-primary-600);
 
   /* Color moderno OKLCH para badges y elementos destacados */
@@ -52,21 +52,21 @@
   --radius-lg: 12px;
 
   /* Sombras de elevación */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05); /* [B8-a] */
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1); /* [B8-a] */
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); /* [B8-a] */
 
   /* Escala de capas y fondo de overlays */
-  --z-sticky: 20;
+  --z-sticky: 20; /* [C5-a] */
   --z-overlay: 40;
   --z-modal: 50;
-  --bg-backdrop: rgb(15 23 42 / 0.55);
+  --bg-backdrop: rgb(15 23 42 / 0.55); /* [C8-a] */
 
   /* Tipografía: familias y escala de Figma */
-  --font-body: 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif; /* [A6-a · A11-c] */
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
   --text-xs: 0.75rem;    /* Caption: 12 px */
-  --text-sm: 0.875rem;   /* Body Small: 14 px */
+  --text-sm: 0.875rem;   /* Body Small: 14 px */ /* [A9-a] */
   --text-base: 1rem;     /* Body: 16 px */
   --text-lg: 1.125rem;   /* H3: 18 px */
   --text-xl: 1.25rem;    /* H2: 20 px */
@@ -76,7 +76,7 @@
 
 /* 2. Estilos base y propiedades heredables */
 @layer base {
-  img, picture, svg {
+  img, picture, svg { /* [B5-a] */
     max-width: 100%;
     height: auto;
     display: block;
@@ -84,10 +84,10 @@
 
   body {
     margin: 0;
-    max-width: 393px;
-    margin-inline: auto;
+    max-width: 393px; /* [B2-a · B1-c] */
+    margin-inline: auto; /* [B2-a] */
     padding-inline: 16px;
-    font-family: var(--font-body);
+    font-family: var(--font-body); /* [A6-a] */
     font-size: var(--text-base);
     font-weight: 400;
     color: var(--text-main);
@@ -97,7 +97,7 @@
 
   h1, h2, h3 {
     font-family: var(--font-display);
-    line-height: 1.2;
+    line-height: 1.2; /* [A10-c] */
     letter-spacing: -0.02em;
     text-wrap: balance;
   }
@@ -107,26 +107,26 @@
   h3 { font-size: var(--text-lg); font-weight: 600; }
 
   p {
-    max-width: 65ch;
+    max-width: 65ch; /* [A10-a] */
   }
 
   /* Fallback para navegadores sin soporte de dvh. */
   main {
-    min-height: 100vh;
-    min-height: 100dvh;
+    min-height: 100vh; /* [A10-a] */
+    min-height: 100dvh; /* [A10-a] */
   }
 
   header {
-    position: sticky;
+    position: sticky; /* [C3-a] */
     inset-block-start: 0;
-    z-index: var(--z-sticky);
+    z-index: var(--z-sticky); /* [C5-a] */
     background-color: var(--bg-surface);
     border-block-end: 1px solid var(--border-subtle);
     padding: 1rem;
   }
 
   main {
-    padding-block-end: 5rem;
+    padding-block-end: 5rem; /* [C4-a] */
   }
 
   header a {
@@ -134,7 +134,7 @@
     text-decoration: none;
   }
 
-  a {
+  a { /* [A5-a] */
     color: var(--brand);
     text-decoration: none;
   }
@@ -155,13 +155,13 @@
     background-color: var(--bg-surface);
     border-block-start: 1px solid var(--border-subtle);
 
-    &[aria-label="Secciones de la app"] {
+    &[aria-label="Secciones de la app"] { /* [C4-a] */
       position: fixed;
       inset-block-end: 0;
-      inset-inline: 0;
-      max-width: 393px;
-      margin-inline: auto;
-      z-index: var(--z-sticky);
+      inset-inline: 0; /* [C4-b] */
+      max-width: 393px; /* [C4-b] */
+      margin-inline: auto; /* [C4-b] */
+      z-index: var(--z-sticky); /* [C5-a] */
     }
 
     ul {
@@ -170,11 +170,11 @@
       margin: 0;
     }
 
-    a {
-      color: var(--text-muted);
+    a { /* [A5-a] */
+      color: var(--text-muted); /* [A5-b] */
       text-decoration: none;
 
-      &[aria-current="page"] {
+      &[aria-current="page"] { /* [A1-a · A5-c] */
         color: var(--brand);
         font-weight: 700;
       }
@@ -191,19 +191,19 @@
   }
 
   article.card {
-    position: relative;
-    isolation: isolate;
+    position: relative; /* [C1-a · C1-b] */
+    isolation: isolate; /* [C5-b] */
     background-color: var(--bg-card);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-sm);
-    padding: 1rem;
-    margin-block-end: 1rem;
+    border: 1px solid var(--border-subtle); /* [B3-a] */
+    border-radius: var(--radius-lg); /* [B7-a] */
+    overflow: hidden; /* [B7-c] */
+    box-shadow: var(--shadow-sm); /* [B8-a] */
+    padding: 1rem; /* [B3-a] */
+    margin-block-end: 1rem; /* [B3-a · B3-b · B3-c] */
 
     &:hover {
       border-color: var(--brand);
-      box-shadow: var(--shadow-md);
+      box-shadow: var(--shadow-md); /* [B8-a · B8-c] */
     }
 
     h3 {
@@ -230,57 +230,57 @@
 
   }
 
-  h2 + .card {
+  h2 + .card { /* [A4-a] */
     border-top: 2px solid var(--brand);
   }
 
 
-  .card-author {
+  .card-author { /* [A9-a · A6-b] */
     font-size: var(--text-sm);
   }
 
-  .card button, .btn-primary {
-    display: inline-block;
-    min-height: 44px;
+  .card button, .btn-primary { /* [A8-a] */
+    display: inline-block; /* [B4-a] */
+    min-height: 44px; /* [B4-a] */
     background-color: var(--color-accent-oklch);
     color: white;
     border: 0;
     border-radius: var(--radius-md);
-    padding: 1rem 1.25rem;
+    padding: 1rem 1.25rem; /* [B4-a] */
     cursor: pointer;
 
-    &:hover { background-color: var(--color-accent-hover); }
+    &:hover { background-color: var(--color-accent-hover); } /* [A8-a · A8-b] */
     &:focus-visible {
       outline: 2px solid var(--brand);
       outline-offset: 2px;
     }
   }
 
-  .card-cover {
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    object-fit: cover;
+  .card-cover { /* [B6-a · C12-a] */
+    width: 100%; /* [B5-c] */
+    aspect-ratio: 2 / 3; /* [B6-b] */
+    object-fit: cover; /* [B6-b] */
     object-position: center top;
     background-color: var(--color-neutral-100);
   }
 
-  .badge {
+  .badge { /* [C12-a] */
     display: inline-block;
-    background-image: linear-gradient(135deg, #f59e0b, #d97706);
+    background-image: linear-gradient(135deg, #f59e0b, #d97706); /* [B9-a] */
     color: #ffffff;
     padding: 0.25em 0.75em;
-    border-radius: 9999px;
+    border-radius: 9999px; /* [B7-a] */
     font-size: var(--text-xs);
     font-weight: 600;
 
-    &:empty { display: none; }
+    &:empty { display: none; } /* [A2-a] */
   }
 
-  .card .badge,
+  .card .badge, /* [C1-a] */
   .book-cover-wrap .badge {
-    position: absolute;
-    inset-block-start: 0.75rem;
-    inset-inline-start: 0.75rem;
+    position: absolute; /* [C1-a] */
+    inset-block-start: 0.75rem; /* [C2-a] */
+    inset-inline-start: 0.75rem; /* [C2-a · C2-c] */
     z-index: 1;
   }
 
@@ -288,17 +288,17 @@
     position: fixed;
     inset-block: 0;
     inset-inline-start: 0;
-    inset-inline-end: auto;
-    margin: 0;
+    inset-inline-end: auto; /* [C6-b] */
+    margin: 0; /* [C6-b] */
     width: min(75vw, 295px);
     height: 100dvh;
     padding: 1.5rem;
     border: 0;
     background-color: var(--bg-surface);
     color: var(--text-main);
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-lg); /* [B8-a] */
 
-    &::backdrop { background-color: var(--bg-backdrop); }
+    &::backdrop { background-color: var(--bg-backdrop); } /* [C8-a] */
   }
 
   .modal {
@@ -308,15 +308,15 @@
     border-radius: var(--radius-lg);
     background-color: var(--bg-surface);
     color: var(--text-main);
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-lg); /* [B8-a] */
 
-    &::backdrop { background-color: var(--bg-backdrop); }
+    &::backdrop { background-color: var(--bg-backdrop); } /* [C8-a] */
   }
 
-  .book-cover-wrap {
+  .book-cover-wrap { /* [C12-a] */
     position: relative;
     isolation: isolate;
-    width: fit-content;
+    width: fit-content; /* [C12-c] */
   }
 
   .book-detail .card-cover { width: 200px; }
@@ -324,24 +324,24 @@
   .book-price { color: var(--brand); font-weight: 700; }
   .book-synopsis { max-width: 65ch; }
 
-  .book-synopsis > p:first-of-type::first-letter {
+  .book-synopsis > p:first-of-type::first-letter { /* [C10-a · C10-b] */
     font-family: var(--font-display);
     font-size: 2.75rem;
     font-weight: 700;
     line-height: 0.9;
-    float: left;
+    float: left; /* [C10-c] */
     margin-inline-end: 0.5rem;
     color: var(--brand);
   }
 
-  .book-specs li::marker {
+  .book-specs li::marker { /* [C11-a] */
     color: var(--brand);
     font-weight: 700;
   }
 
-  section > h2::after {
-    content: "";
-    display: block;
+  section > h2::after { /* [C9-a] */
+    content: ""; /* [C9-b] */
+    display: block; /* [C9-c] */
     width: 2.5rem;
     height: 3px;
     margin-block-start: 0.35rem;
@@ -365,19 +365,19 @@
   }
 
   /* :has() selecciona tarjetas que contienen una etiqueta con contenido. */
-  article:has(.badge:not(:empty)) {
+  article:has(.badge:not(:empty)) { /* [A3-a] */
     border-color: var(--brand);
   }
 
-  button[aria-label] {
+  button[aria-label] { /* [B10-b] */
     background: transparent;
     border: 0;
-    color: var(--text-main);
+    color: var(--text-main); /* [B10-b · B10-c] */
     padding: 0.5rem;
     border-radius: var(--radius-md);
     cursor: pointer;
 
-    &:hover {
+    &:hover { /* [B10-b] */
       color: var(--brand);
     }
 
